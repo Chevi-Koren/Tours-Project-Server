@@ -59,7 +59,7 @@ namespace Dal.Services
                                                                                                        .ThenInclude(cl => cl.Class).ToListAsync();
         #endregion
 
-        #region
+        #region GetById
         public async Task<Order?> GetById(int id) => (await GetAll()).Find(ord => ord.Id == id);
         #endregion
     }

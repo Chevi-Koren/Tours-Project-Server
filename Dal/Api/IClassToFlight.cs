@@ -13,7 +13,6 @@ namespace Dal.Api
         Task<List<ClassToFlight>> GetAll();
         Task Create(ClassToFlight item);
         Task<List<ClassToFlight>> Update(ClassToFlight item);
-
         Task<List<ClassToFlight>> GetAllSales();
         Task Delete(int id);
     }

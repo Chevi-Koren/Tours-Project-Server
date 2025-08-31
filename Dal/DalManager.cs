@@ -14,18 +14,13 @@ namespace Dal
     {
         dbcontext data;
         public ICustomers Customers { get; }
-
         public IFlight Flights { get; }
-
         public IClasses Classes { get; }
-
         public IClassToFlight ClassToFlight { get; }
         public IDestination Destination { get; }
         public IThisFlight ThisFlight { get; }
         public IOrder Order { get; }
         public IOrderDetails OrdersDetails { get; }
-
-
 
         public DalManager()
         {
@@ -38,7 +33,6 @@ namespace Dal
             ThisFlight = new DalThisFlightService(data);
             Order = new DalOrderService(data);
             OrdersDetails = new DalOrdersDetailService(data);
-
         }
     }
 }
